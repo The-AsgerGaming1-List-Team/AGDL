@@ -21,6 +21,14 @@
             "percent": 100,
             "cbf": "cbf",
             "hz": 60
+        },
+                        {
+            "user": "MMDzNz",
+            "link": "https://www.youtube.com/watch?v=yK5fZU6TGOM",
+            "percent": 100,
+            "hz": 120,
+            "cbf": "cbf",
+            "enjoyment": 50
         }
     ]
 }
